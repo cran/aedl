@@ -1,0 +1,14 @@
+bibentry(
+  bibtype = "Article",
+  title = "Inference using an exact distribution of test statistic for random-effects meta-analysis",
+  author = c(
+    person("Keisuke", "Hanada"),
+    person("Tomoyuki", "Sugimoto")
+  ),
+  journal = "Annals of the Institute of Statistical Mathematics",
+  year = "2023",
+  volume = "75",
+  number = "2",
+  pages = "281--302",
+  doi = "10.1007/s10463-022-00844-4"
+)
